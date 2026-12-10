@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Media — Oliver Leaver-Smith</title>
+    <meta
+        name="description"
+        content="Writing, talks, podcasts and other appearances by Oliver Leaver-Smith."
+    >
+
+    <style>
+        :root {
+            --background: #f7f6f2;
+            --text: #181818;
+            --muted: #6c6a65;
+            --rule: #d8d6cf;
+            --accent: #b34822;
+            --max-width: 920px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 18px;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font-family:
+                -apple-system,
+                BlinkMacSystemFont,
+                "Segoe UI",
+                Helvetica,
+                Arial,
+                sans-serif;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        main {
+            width: min(calc(100% - 3rem), var(--max-width));
+            margin: 0 auto;
+            padding: 6rem 0;
+        }
+
+        header {
+            margin-bottom: 6rem;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(4rem, 12vw, 8rem);
+            font-weight: 700;
+            line-height: 0.9;
+            letter-spacing: -0.07em;
+        }
+
+        .intro {
+            max-width: 620px;
+            margin-top: 2rem;
+            color: var(--muted);
+            font-size: 1.1rem;
+        }
+
+        section {
+            display: grid;
+            grid-template-columns: 160px 1fr;
+            gap: 2rem;
+            padding: 2.5rem 0 4rem;
+            border-top: 1px solid var(--rule);
+        }
+
+        h2 {
+            margin: 0;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+        }
+
+        .section-content > p:first-child {
+            margin-top: 0;
+        }
+
+        .section-note {
+            max-width: 620px;
+            margin-bottom: 2.5rem;
+            color: var(--muted);
+        }
+
+        .items {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .item {
+            padding: 1.25rem 0;
+            border-top: 1px solid var(--rule);
+        }
+
+        .item:first-child {
+            padding-top: 0;
+            border-top: 0;
+        }
+
+        .item-title {
+            display: block;
+            margin-bottom: 0.2rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            line-height: 1.35;
+        }
+
+        .item-meta {
+            display: block;
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+
+        .unavailable {
+            opacity: 0.65;
+        }
+
+        .status {
+            margin-left: 0.35rem;
+            font-size: 0.72rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration-color: var(--rule);
+            text-decoration-thickness: 1px;
+            text-underline-offset: 0.2em;
+            transition:
+                color 120ms ease,
+                text-decoration-color 120ms ease;
+        }
+
+        a:hover {
+            color: var(--accent);
+            text-decoration-color: var(--accent);
+        }
+
+        .item-title a {
+            text-decoration: none;
+        }
+
+        .item-title a::after {
+            content: " ↗";
+            color: var(--accent);
+            font-size: 0.75em;
+            font-weight: 400;
+        }
+
+        .featured-link {
+            display: block;
+            padding: 1.5rem 0;
+            border-top: 1px solid var(--rule);
+            text-decoration: none;
+        }
+
+        .featured-link:first-of-type {
+            border-top: 0;
+            padding-top: 0;
+        }
+
+        .featured-link strong {
+            display: block;
+            font-size: clamp(1.5rem, 4vw, 2.25rem);
+            line-height: 1.2;
+            letter-spacing: -0.035em;
+        }
+
+        .featured-link strong::after {
+            content: " ↗";
+            color: var(--accent);
+            font-size: 0.55em;
+            vertical-align: middle;
+        }
+
+        .featured-link span {
+            display: block;
+            margin-top: 0.35rem;
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+
+        footer {
+            display: grid;
+            grid-template-columns: 160px 1fr;
+            gap: 2rem;
+            padding-top: 2.5rem;
+            border-top: 1px solid var(--rule);
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+
+        footer p {
+            margin: 0;
+            max-width: 620px;
+        }
+
+        footer strong {
+            color: var(--text);
+        }
+
+        @media (max-width: 650px) {
+            html {
+                font-size: 16px;
+            }
+
+            main {
+                width: min(calc(100% - 2rem), var(--max-width));
+                padding: 3rem 0;
+            }
+
+            header {
+                margin-bottom: 4rem;
+            }
+
+            h1 {
+                font-size: clamp(4rem, 22vw, 6rem);
+            }
+
+            section,
+            footer {
+                grid-template-columns: 1fr;
+                gap: 1.25rem;
+            }
+
+            section {
+                padding: 2rem 0 3rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+
+        <header>
+            <h1>Media</h1>
+
+            <p class="intro">
+                Writing, talks, podcasts and other appearances, mostly about
+                operations, resilience, DevOps and occasionally breaking
+                production on purpose.
+            </p>
+        </header>
+
+
+        <!-- WRITING -->
+
+        <section>
+            <h2>Writing</h2>
+
+            <div class="section-content">
+
+                <a class="featured-link" href="https://ols.wtf/blog/">
+                    <strong>ols.wtf/blog</strong>
+                    <span>Current writing</span>
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- PODCASTS -->
+
+        <section>
+            <h2>Podcasts</h2>
+
+            <div class="section-content">
+
+                <p class="section-note">
+                    Conversations about operations, resilience, failure
+                    and the things we learn when systems misbehave.
+                </p>
+
+                <ul class="items">
+
+                    <li class="item">
+                        <span class="item-title">
+                            <a href="https://open.spotify.com/episode/4AwUweQzAsART2nhwwKKI0">
+                                Oliver Leaver-Smith — On how “just a monitoring change”
+                                took down the entire site and resilience engineering
+                            </a>
+                        </span>
+
+                        <span class="item-meta">
+                            Software Misadventures · Episode 5
+                        </span>
+                    </li>
+
+                    <li class="item unavailable">
+                        <span class="item-title">
+                            Learning from CHAOS with Oliver Leaver-Smith
+                        </span>
+
+                        <span class="item-meta">
+                            The Retro — That Agile Podcast
+                            <span class="status">No longer available</span>
+                        </span>
+                    </li>
+
+                </ul>
+
+            </div>
+        </section>
+
+
+        <!-- TALKS -->
+
+        <section>
+            <h2>Talks</h2>
+
+            <div class="section-content">
+
+                <p class="section-note">
+                    Talks given at conferences, community events and technology
+                    meetups. Where a recording exists, the title links to it.
+                </p>
+
+                <ul class="items">
+
+                    <li class="item">
+                        <span class="item-title">
+                            Paid to Sleep
+                        </span>
+                        <span class="item-meta">
+                            DevOpsDays Berlin · 8 May 2024
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            <a href="https://youtu.be/5wUMEDWYOVc">
+                                Paid to Sleep
+                            </a>
+                        </span>
+                        <span class="item-meta">
+                            DevOpsDays London · 30 September 2022
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            <a href="https://youtu.be/dxN8CrcHEvk?t=224">
+                                Paid to Sleep
+                            </a>
+                        </span>
+                        <span class="item-meta">
+                            Sheffield DevOps · 14 April 2022
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            <a href="https://www.youtube.com/watch?v=MKPzqlKBN58">
+                                You Did What?
+                            </a>
+                        </span>
+                        <span class="item-meta">
+                            DevOps Underground · 20 May 2020
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            You Did What?
+                        </span>
+                        <span class="item-meta">
+                            Sheffield DevOps · 10 October 2019
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            Paid to Sleep
+                        </span>
+                        <span class="item-meta">
+                            Chaos Community Day · 13 September 2019
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            You Did What?
+                        </span>
+                        <span class="item-meta">
+                            Sky Betting &amp; Gaming TechEdge · 22 August 2019
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            Storing Secrets in DNS
+                        </span>
+                        <span class="item-meta">
+                            Sheffield DevOps · 14 June 2018
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            <a href="https://www.youtube.com/watch?v=CpWM_eVfRBM">
+                                Storing Secrets in DNS
+                            </a>
+                        </span>
+                        <span class="item-meta">
+                            Securi-Tay 2018 · 19 May 2018
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            <a href="https://www.youtube.com/watch?v=fbgqEYxRlhI">
+                                Engineered Chaos: Breaking Prod and Getting Away With It
+                            </a>
+                        </span>
+                        <span class="item-meta">
+                            Securi-Tay 2018 · 19 May 2018
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            Engineered Chaos: Breaking Prod and Getting Away With It
+                        </span>
+                        <span class="item-meta">
+                            Sheffield DevOps · 12 April 2018
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            <a href="https://www.youtube.com/watch?v=pew9LTfxMaw">
+                                Engineered Chaos: Breaking Prod and Getting Away With It
+                            </a>
+                        </span>
+                        <span class="item-meta">
+                            UKNOF39 · 17 January 2018
+                        </span>
+                    </li>
+
+                </ul>
+
+            </div>
+        </section>
+
+
+        <!-- ARCHIVE -->
+
+        <section>
+            <h2>Archive</h2>
+
+            <div class="section-content">
+
+                <p class="section-note">
+                    Writing originally published on the Sky Betting &amp; Gaming
+                    technology blog. The site is no longer online, so these links
+                    point to copies preserved by the Internet Archive.
+                </p>
+
+                <ul class="items">
+
+                    <li class="item">
+                        <span class="item-title">
+                            <a href="https://web.archive.org/web/20230128010814/https://sbg.technology/2020/12/09/its-just-a-monitoring-change/">
+                                It’s Just a Monitoring Change
+                            </a>
+                        </span>
+                        <span class="item-meta">
+                            SBG Technology · 9 December 2020 · Archived
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            <a href="https://web.archive.org/web/20240422200804/https://sbg.technology/2020/08/21/zero-downtime-kubernetes-deployments/">
+                                Zero-Downtime Kubernetes Deployments
+                            </a>
+                        </span>
+                        <span class="item-meta">
+                            SBG Technology · 21 August 2020 · Archived
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            <a href="https://web.archive.org/web/20240422180059/https://sbg.technology/2020/02/07/rising-from-the-ashes/">
+                                Rising from the Ashes
+                            </a>
+                        </span>
+                        <span class="item-meta">
+                            SBG Technology · 7 February 2020 · Archived
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            <a href="https://web.archive.org/web/20240226171851/https://sbg.technology/2019/09/17/chaos-community-day/">
+                                Chaos + Resilience Community Day 2019
+                            </a>
+                        </span>
+                        <span class="item-meta">
+                            SBG Technology · 17 September 2019 · Archived
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            <a href="https://web.archive.org/web/20240226163106/https://sbg.technology/2018/05/04/firedrills-in-core/">
+                                Crash! Bang! Wallop! Practice Makes Perfect
+                            </a>
+                        </span>
+                        <span class="item-meta">
+                            SBG Technology · 4 May 2018 · Archived
+                        </span>
+                    </li>
+
+                    <li class="item">
+                        <span class="item-title">
+                            <a href="https://web.archive.org/web/20191014074602/https://sbg.technology/2018/01/05/devopsdays-berlin-2017/">
+                                DevOpsDays Berlin 2017
+                            </a>
+                        </span>
+                        <span class="item-meta">
+                            SBG Technology · 5 January 2018 · Archived
+                        </span>
+                    </li>
+
+                </ul>
+
+            </div>
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+            <strong>Discuss</strong>
+
+            <p>
+                Comments, corrections or questions can be sent to
+                <a href="mailto:~ols/public-inbox@lists.sr.ht">
+                    ~ols/public-inbox@lists.sr.ht
+                </a>.
+                The
+                <a href="https://lists.sr.ht/~ols/public-inbox">
+                    public inbox
+                </a>
+                is available on SourceHut.
+            </p>
+        </footer>
+
+    </main>
+</body>
+</html>
